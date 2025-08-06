@@ -1,0 +1,134 @@
+/* Web記事風レイアウト */
+.layout-web-article {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+  line-height: 1.7;
+  color: #333;
+}
+
+.layout-web-article .heading-1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 2rem 0 1rem 0;
+  color: #1a1a1a;
+  line-height: 1.2;
+}
+
+.layout-web-article .heading-2 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 1.8rem 0 1rem 0;
+  color: #2c3e50;
+  border-bottom: 3px solid #3498db;
+  padding-bottom: 0.5rem;
+}
+
+.layout-web-article .heading-3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 1.5rem 0 0.8rem 0;
+  color: #34495e;
+}
+
+.layout-web-article .heading-4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.6rem 0;
+  color: #2c3e50;
+}
+
+.layout-web-article p {
+  margin: 1rem 0;
+  text-align: justify;
+}
+
+.layout-web-article .custom-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.layout-web-article .custom-table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+  padding: 1rem;
+  text-align: left;
+}
+
+.layout-web-article .custom-table td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid #e1e8ed;
+}
+
+.layout-web-article .custom-table tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+.layout-web-article .code-block {
+  margin: 1.5rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.layout-web-article .code-title {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  color: white;
+  padding: 0.8rem 1.2rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.layout-web-article .code-block pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 1.2rem;
+  margin: 0;
+  overflow-x: auto;
+}
+
+.layout-web-article blockquote {
+  border-left: 4px solid #3498db;
+  background-color: #f8f9fa;
+  margin: 1.5rem 0;
+  padding: 1rem 1.5rem;
+  font-style: italic;
+  border-radius: 0 4px 4px 0;
+}
+
+.layout-web-article ul, 
+.layout-web-article ol {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+.layout-web-article li {
+  margin: 0.5rem 0;
+}
+
+.layout-web-article img {
+  max-width: 100%;
+  height: auto;
+  margin: 1.5rem auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.layout-web-article .icon {
+  display: inline-block;
+  margin: 0 0.25rem;
+  font-size: 1.1em;
+}
+
+@media print {
+  .layout-web-article {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+}
